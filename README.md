@@ -16,6 +16,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [2418-sort-the-people](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2418-sort-the-people) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3019-number-of-changing-keys](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3019-number-of-changing-keys) |
+| [3110-score-of-a-string](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3110-score-of-a-string) |
 ## Simulation
 |  |
 | ------- |
