@@ -12,6 +12,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [1528-shuffle-string](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1528-shuffle-string) |
 | [1816-truncate-sentence](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1816-truncate-sentence) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2418-sort-the-people](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2418-sort-the-people) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2744-find-maximum-number-of-string-pairs) |
@@ -41,6 +42,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [1822-sign-of-the-product-of-an-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1920-build-array-from-permutation](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1929-concatenation-of-array) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2418-sort-the-people](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2418-sort-the-people) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2744-find-maximum-number-of-string-pairs) |
