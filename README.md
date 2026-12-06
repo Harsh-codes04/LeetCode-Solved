@@ -72,6 +72,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [3024-type-of-triangle](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3024-type-of-triangle) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3536-maximum-product-of-two-digits](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3536-maximum-product-of-two-digits) |
 ## Sorting
 |  |
 | ------- |
@@ -79,6 +80,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [0977-squares-of-a-sorted-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0977-squares-of-a-sorted-array) |
 | [2418-sort-the-people](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2418-sort-the-people) |
 | [3024-type-of-triangle](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3024-type-of-triangle) |
+| [3536-maximum-product-of-two-digits](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3536-maximum-product-of-two-digits) |
 ## Polygons
 |  |
 | ------- |
