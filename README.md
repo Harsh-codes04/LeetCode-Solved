@@ -51,6 +51,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [3024-type-of-triangle](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3024-type-of-triangle) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Binary Search
 |  |
 | ------- |
@@ -74,6 +75,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [3024-type-of-triangle](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3024-type-of-triangle) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3536-maximum-product-of-two-digits](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3536-maximum-product-of-two-digits) |
 ## Sorting
 |  |
@@ -100,6 +102,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2418-sort-the-people](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2418-sort-the-people) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Stack
 |  |
 | ------- |
