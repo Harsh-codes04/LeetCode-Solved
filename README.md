@@ -6,6 +6,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0013-roman-to-integer) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0657-robot-return-to-origin](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0709-to-lower-case) |
@@ -60,6 +61,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0189-rotate-array) |
 | [0507-perfect-number](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0507-perfect-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -99,6 +101,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0217-contains-duplicate) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2418-sort-the-people](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2418-sort-the-people) |
