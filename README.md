@@ -31,6 +31,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0035-search-insert-position) |
 | [0189-rotate-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0217-contains-duplicate) |
@@ -101,6 +102,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0217-contains-duplicate) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1832-check-if-the-sentence-is-pangram) |
