@@ -7,6 +7,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0657-robot-return-to-origin](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0657-robot-return-to-origin) |
@@ -114,6 +115,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0682-baseball-game) |
 ## Greedy
 |  |
@@ -151,4 +153,8 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
