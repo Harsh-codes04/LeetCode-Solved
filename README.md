@@ -71,6 +71,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [0013-roman-to-integer](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0507-perfect-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1323-maximum-69-number) |
@@ -174,4 +175,8 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0014-longest-common-prefix) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
