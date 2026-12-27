@@ -22,6 +22,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3019-number-of-changing-keys](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3019-number-of-changing-keys) |
 | [3110-score-of-a-string](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3110-score-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -31,6 +32,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [1929-concatenation-of-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1929-concatenation-of-array) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [3894-traffic-signal-color](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -89,6 +91,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [3232-find-if-digit-game-can-be-won](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3536-maximum-product-of-two-digits](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3536-maximum-product-of-two-digits) |
+| [3894-traffic-signal-color](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
