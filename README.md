@@ -182,4 +182,8 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0319-bulb-switcher) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
