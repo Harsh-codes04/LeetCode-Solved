@@ -186,4 +186,5 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 |  |
 | ------- |
 | [0595-big-countries](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0595-big-countries) |
+| [1757-recyclable-and-low-fat-products](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
