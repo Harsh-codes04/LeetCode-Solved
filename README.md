@@ -45,6 +45,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [0682-baseball-game](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0977-squares-of-a-sorted-array) |
+| [1480-running-sum-of-1d-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1528-shuffle-string) |
 | [1550-three-consecutive-odds](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1550-three-consecutive-odds) |
 | [1816-truncate-sentence](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1816-truncate-sentence) |
@@ -187,4 +188,8 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | ------- |
 | [0595-big-countries](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/0595-big-countries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1757-recyclable-and-low-fat-products) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
