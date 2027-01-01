@@ -20,6 +20,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2418-sort-the-people](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2418-sort-the-people) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [2942-find-words-containing-character](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3019-number-of-changing-keys) |
 | [3110-score-of-a-string](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3110-score-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3894-traffic-signal-color) |
@@ -58,6 +59,7 @@ My daily LeetCode solutions using Java | Practicing Data Structures and Algorith
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2942-find-words-containing-character](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/2942-find-words-containing-character) |
 | [3024-type-of-triangle](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3024-type-of-triangle) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Harsh-codes04/LeetCode-Solved/tree/master/3232-find-if-digit-game-can-be-won) |
